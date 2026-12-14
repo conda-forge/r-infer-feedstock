@@ -3,7 +3,7 @@
 
 package:
   name: r-infer
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 22865e3801b7e2811ec62a126c7134af52fd894d9b8f0f95ec4fb62a7060ab6c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
